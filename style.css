@@ -1,0 +1,41 @@
+:root {
+    --neon-yellow: #ffea00;
+    --dark-card: #1a1a1a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0d0d !important;
+}
+
+.card {
+    background-color: var(--dark-card);
+    border: 1px solid rgba(255, 234, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--neon-yellow);
+    box-shadow: 0 0 20px rgba(255, 234, 0, 0.3);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid rgba(255, 234, 0, 0.1);
+}
+
+.text-warning {
+    color: var(--neon-yellow) !important;
+}
+
+.btn-outline-warning:hover {
+    box-shadow: 0 0 10px var(--neon-yellow);
+}
+
+.news-date {
+    font-size: 0.85rem;
+    color: #888;
+}
